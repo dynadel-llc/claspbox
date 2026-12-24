@@ -1,0 +1,44 @@
+name: Close external pull requests
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close-external-pr:
+    runs-on: ubuntu-latest
+    if: >-
+      github.event.pull_request.author_association != 'OWNER' &&
+      github.event.pull_request.author_association != 'MEMBER' &&
+      github.event.pull_request.author_association != 'COLLABORATOR'
+    steps:
+      - name: Comment and close pull request
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const pull_number = context.payload.pull_request.number;
+
+            await github.rest.issues.createComment({
+              owner,
+              repo,
+              issue_number: pull_number,
+              body: [
+                "Thanks for your interest in Claspbox.",
+                "",
+                "This repository is a read-only public mirror of Claspbox's cryptographic core, format specification, test vectors, and offline backup verifier, published for transparency and independent verification. We do not accept external pull requests.",
+                "",
+                "- For general support or feedback, email **support@claspbox.com** or visit https://claspbox.com/support/.",
+                "- To report a security issue responsibly, please see [SECURITY.md](SECURITY.md) or email **support@claspbox.com**."
+              ].join("\n")
+            });
+
+            await github.rest.pulls.update({
+              owner,
+              repo,
+              pull_number,
+              state: "closed"
+            });

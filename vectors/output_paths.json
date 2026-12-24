@@ -1,0 +1,351 @@
+{
+ "description": "Output paths for recovered files. Both verifiers must produce exactly these paths: items in Trash, or below a trashed folder, go under _Trash; names that differ only in case or Unicode form get (2), (3) and so on, oldest first; a folder of your own named _Trash becomes _Trash (2).",
+ "entries": [
+  {
+   "id": "00000000-0000-4000-8000-000000000001",
+   "name": "notes.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 10,
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000002",
+   "name": "Notes.TXT",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 20,
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000003",
+   "name": "notes.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 30,
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000004",
+   "name": "_Trash",
+   "isDirectory": true,
+   "size": 0,
+   "createdAt": 5
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000005",
+   "name": "report.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 6,
+   "parent": "00000000-0000-4000-8000-000000000004"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000006",
+   "name": "report.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 7,
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000007",
+   "name": "Project",
+   "isDirectory": true,
+   "size": 0,
+   "createdAt": 1,
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000008",
+   "name": "plan.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 1,
+   "parent": "00000000-0000-4000-8000-000000000007",
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000009",
+   "name": "Project",
+   "isDirectory": true,
+   "size": 0,
+   "createdAt": 2,
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000010",
+   "name": "plan.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 2,
+   "parent": "00000000-0000-4000-8000-000000000009",
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000011",
+   "name": "Docs",
+   "isDirectory": true,
+   "size": 0,
+   "createdAt": 1
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000012",
+   "name": "a.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 1,
+   "parent": "00000000-0000-4000-8000-000000000011",
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000013",
+   "name": "a.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 2,
+   "parent": "00000000-0000-4000-8000-000000000011"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000014",
+   "name": "Résumé.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 1
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000015",
+   "name": "Résumé.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 2
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000016",
+   "name": ".env",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 1
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000017",
+   "name": ".ENV",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 2
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000018",
+   "name": "Old",
+   "isDirectory": true,
+   "size": 0,
+   "createdAt": 1,
+   "trashedAt": 800000000.0
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000019",
+   "name": "x.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 1,
+   "parent": "00000000-0000-4000-8000-000000000018"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000020",
+   "name": "a (2).txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 3,
+   "parent": "00000000-0000-4000-8000-000000000011"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000021",
+   "name": "A.txt",
+   "isDirectory": false,
+   "size": 0,
+   "createdAt": 4,
+   "parent": "00000000-0000-4000-8000-000000000011"
+  }
+ ],
+ "expected_paths": {
+  "00000000-0000-4000-8000-000000000001": "_Trash/notes.txt",
+  "00000000-0000-4000-8000-000000000002": "_Trash/Notes (2).TXT",
+  "00000000-0000-4000-8000-000000000003": "_Trash/notes (3).txt",
+  "00000000-0000-4000-8000-000000000004": "_Trash (2)",
+  "00000000-0000-4000-8000-000000000005": "_Trash (2)/report.txt",
+  "00000000-0000-4000-8000-000000000006": "_Trash/report.txt",
+  "00000000-0000-4000-8000-000000000007": "_Trash/Project",
+  "00000000-0000-4000-8000-000000000008": "_Trash/Project/plan.txt",
+  "00000000-0000-4000-8000-000000000009": "_Trash/Project (2)",
+  "00000000-0000-4000-8000-000000000010": "_Trash/Project (2)/plan.txt",
+  "00000000-0000-4000-8000-000000000011": "Docs",
+  "00000000-0000-4000-8000-000000000012": "_Trash/Docs/a.txt",
+  "00000000-0000-4000-8000-000000000013": "Docs/a.txt",
+  "00000000-0000-4000-8000-000000000014": "Résumé.txt",
+  "00000000-0000-4000-8000-000000000015": "Résumé (2).txt",
+  "00000000-0000-4000-8000-000000000016": ".env",
+  "00000000-0000-4000-8000-000000000017": ".ENV (2)",
+  "00000000-0000-4000-8000-000000000018": "_Trash/Old",
+  "00000000-0000-4000-8000-000000000019": "_Trash/Old/x.txt",
+  "00000000-0000-4000-8000-000000000020": "Docs/a (2).txt",
+  "00000000-0000-4000-8000-000000000021": "Docs/A (3).txt"
+ },
+ "rejected": [
+  {
+   "reason": "duplicate item IDs",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "a.txt",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    },
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "b.txt",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "unsafe name ''",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "unsafe name '.'",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": ".",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "unsafe name '..'",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "..",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "unsafe name 'a/b'",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "a/b",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "unsafe name '..\\\\b'",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "..\\b",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "unsafe name 'x\\x00y'",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "x\u0000y",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "unsafe name 'tab\\there'",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "tab\there",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "unsafe name 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "folder cycle",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "a",
+     "parent": "00000000-0000-4000-8000-000000000002",
+     "isDirectory": true,
+     "size": 0,
+     "createdAt": 0
+    },
+    {
+     "id": "00000000-0000-4000-8000-000000000002",
+     "name": "b",
+     "parent": "00000000-0000-4000-8000-000000000001",
+     "isDirectory": true,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  },
+  {
+   "reason": "parent is a file",
+   "entries": [
+    {
+     "id": "00000000-0000-4000-8000-000000000001",
+     "name": "f",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    },
+    {
+     "id": "00000000-0000-4000-8000-000000000002",
+     "name": "g",
+     "parent": "00000000-0000-4000-8000-000000000001",
+     "isDirectory": false,
+     "size": 0,
+     "createdAt": 0
+    }
+   ]
+  }
+ ]
+}
